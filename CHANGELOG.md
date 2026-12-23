@@ -1,33 +1,17 @@
 # Changelog
 
-## Unreleased
+## 0.4.0 (unreleased)
 
-- Audit the full recorder-to-phone flow: isolate sync-request cancellation,
-  prioritize new walks, guard unreadable journals, preserve authorization through
-  outages, resolve pending Google gap creates before replanning, and freeze step
-  identities before publication. Exercise the production step-write transaction
-  through crash, disk-failure and hidden-read replays.
-- Finish disconnected recordings from preserved readings with explicit totals
-  review; remove the obsolete native-workout correction path. See the
-  [flow reliability audit](docs/FLOW-AUDIT.md) for evidence and remaining limits.
-- Add optional missing-step exports for direct Google Health + PadSteps in Bevel,
-  with versioned revisions, pending-write recovery and step-feedback detection.
-- Keep full-count mode as the default for existing public configurations.
+A rewrite to make both apps simple.
 
-- Expose read-only source comparisons on saved walks and document Bevel direct
-  Google versus Apple Health step duplication.
-
-- Recheck pre-upload overlap reviews after an exercise is removed.
-- Compare pad steps with reconciled Google interval steps and workout summaries.
-- Review an app-owned in-place correction instead of creating a second workout;
-  native Google/Fitbit workouts remain untouched.
-- Audit recent saved walks for later auto-detected exercises.
-- Keep uncertain attempts protected and preserve per-resource HealthKit identity.
-- Verify one recovered walk through Google and the phone: one HealthKit sample,
-  repeat-sync adoption, and an observed daily increase equal to the missing steps.
-
-See [overlapping workouts](docs/OVERLAPPING-WORKOUTS.md) for limits and validation.
-
+- One screen in each app: today's steps, and your walks with a tick or a clock.
+- Walks no longer get stuck in review. Any Google workout counts as covered time,
+  whatever type Fitbit gave it.
+- The Mac sends steps to the iPhone through your private iCloud. Xcode, a paired
+  phone and signing keys are no longer needed for syncing.
+- Only the Mac signs in to Google.
+- Removed: manual reviews, corrections, evidence exports, background phone checks
+  and the full-count step mode.
 
 ## 0.3.0 — public source preview
 
