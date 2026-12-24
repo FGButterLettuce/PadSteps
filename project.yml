@@ -13,7 +13,7 @@ settings:
     DEVELOPMENT_TEAM: ${PADSTEPS_APPLE_TEAM}
     CODE_SIGN_STYLE: Automatic
     CURRENT_PROJECT_VERSION: "1"
-    MARKETING_VERSION: "0.4.0"
+    MARKETING_VERSION: "0.4.1"
 targets:
   PadStepsMac:
     type: application
@@ -25,13 +25,14 @@ targets:
     info:
       path: .local/Mac-Info.plist
       properties:
+        CFBundleIconFile: AppIcon
         PadStepsPhoneBundleID: ${PADSTEPS_PHONE_BUNDLE_ID}
     settings:
       base:
+        PRODUCT_NAME: PadSteps
         PRODUCT_BUNDLE_IDENTIFIER: ${PADSTEPS_MAC_BUNDLE_ID}
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: PadSteps
-        INFOPLIST_KEY_CFBundleIconFile: AppIcon
         INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: PadSteps reads your walking pad's measured steps and saves a walking workout when you stop.
         INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.healthcare-fitness
         ENABLE_HARDENED_RUNTIME: YES

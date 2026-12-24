@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1 — 2026-12-24
+
+- The Mac app shows its logo instead of a blank icon, and is named PadSteps everywhere.
+
 ## 0.4.0 — 2026-12-23
 
 A rewrite to make both apps simple.
